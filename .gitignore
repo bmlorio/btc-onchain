@@ -1,0 +1,37 @@
+# macOS
+.DS_Store
+.AppleDouble
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.env/
+
+# Logs
+*.log
+*.out
+*.err
+
+# Jupyter notebooks
+.ipynb_checkpoints
+
+# Data
+data/raw/
+data/processed/
+
+# IDEs
+.vscode/
+.idea/

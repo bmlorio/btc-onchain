@@ -1,0 +1,20 @@
+# Librerías básicas de análisis
+pandas
+numpy
+matplotlib
+plotly
+
+# Backtesting
+backtrader
+
+# Dashboards
+streamlit
+
+# APIs y requests
+requests
+pyyaml
+protobuf>=6.30.0
+
+# Opcionales (expandir más adelante)
+ccxt         # Para conectar con exchanges
+optuna       # Para optimización de parámetros
